@@ -1,8 +1,10 @@
-TABLE User
+**TABLE User**
 * INT id
 * TEXT name
 
-TABLE FoodPortion
+***
+
+**TABLE FoodPortion**
 * INT id
 * DATE date
 * INT product_quantity
