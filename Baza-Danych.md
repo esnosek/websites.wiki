@@ -16,6 +16,8 @@
 **TABLE UserNeeds**
 * INT id
 * INT user_id
+* DATE start_date
+* DATE end_date
 * INT energy
 * INT protein
 * INT carbohydrates
