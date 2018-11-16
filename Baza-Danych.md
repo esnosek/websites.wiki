@@ -4,7 +4,7 @@
 
 ***
 
-**TABLE FoodPortion**
+**TABLE Meal**
 * INT id
 * INT user_id (FOREIGN KEY)
 * DATE date
