@@ -1,6 +1,6 @@
-### Elasticsearch data schema
+Elasticsearch data schema
 
-{  
+{
    "_index":"food-index",
    "_type":"product",
    "_id":"QzOVtmYBxlpUyraYyDpa",
